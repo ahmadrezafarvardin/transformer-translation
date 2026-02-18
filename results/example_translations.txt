@@ -1,0 +1,70 @@
+======================================================================
+EXAMPLE TRANSLATIONS (DE → EN)
+======================================================================
+
+--- Example 1 ---
+  Source (DE):     Ein Mann mit einem orangefarbenen Hut, der etwas anstarrt.
+  Target (EN):     A man in an orange hat starring at something.
+  Predicted (EN):  a man in an orange hat <unk> something .
+
+--- Example 2 ---
+  Source (DE):     Ein Boston Terrier läuft über saftig-grünes Gras vor einem weißen Zaun.
+  Target (EN):     A Boston Terrier is running on lush green grass in front of a white fence.
+  Predicted (EN):  a <unk> dog runs across grass in front of a white fence .
+
+--- Example 3 ---
+  Source (DE):     Ein Mädchen in einem Karateanzug bricht ein Brett mit einem Tritt.
+  Target (EN):     A girl in karate uniform breaking a stick with a front kick.
+  Predicted (EN):  a girl in a karate uniform is <unk> a board .
+
+--- Example 4 ---
+  Source (DE):     Fünf Leute in Winterjacken und mit Helmen stehen im Schnee mit Schneemobilen im Hintergrund.
+  Target (EN):     Five people wearing winter jackets and helmets stand in the snow, with snowmobiles in the background.
+  Predicted (EN):  five people in winter jackets and helmets stand in the snow with snow - trees in the background .
+
+--- Example 5 ---
+  Source (DE):     Leute Reparieren das Dach eines Hauses.
+  Target (EN):     People are fixing the roof of a house.
+  Predicted (EN):  people repair the roof of a house .
+
+--- Example 6 ---
+  Source (DE):     Ein hell gekleideter Mann fotografiert eine Gruppe von Männern in dunklen Anzügen und mit Hüten, die um eine Frau in einem trägerlosen Kleid herum stehen.
+  Target (EN):     A man in light colored clothing photographs a group of men wearing dark suits and hats standing around a woman dressed in a strapless gown.
+  Predicted (EN):  a brightly colored man is taking a picture of men in dark suits and hats stand around a woman in a dress .
+
+--- Example 7 ---
+  Source (DE):     Eine Gruppe von Menschen steht vor einem Iglu.
+  Target (EN):     A group of people standing in front of an igloo.
+  Predicted (EN):  a group of people standing in front of an empty chair .
+
+--- Example 8 ---
+  Source (DE):     Ein Junge in einem roten Trikot versucht, die Home Base zu erreichen, während der Catcher im blauen Trikot versucht, ihn zu fangen.
+  Target (EN):     A boy in a red uniform is attempting to avoid getting out at home plate, while the catcher in the blue uniform is attempting to catch him.
+  Predicted (EN):  a boy in a red jersey is trying to catch the plate , as the blue jersey is trying to catch him .
+
+--- Example 9 ---
+  Source (DE):     Ein Typ arbeitet an einem Gebäude.
+  Target (EN):     A guy works on a building.
+  Predicted (EN):  a guy working on a building .
+
+--- Example 10 ---
+  Source (DE):     Ein Mann in einer Weste sitzt auf einem Stuhl und hält Magazine.
+  Target (EN):     A man in a vest is sitting in a chair and holding magazines.
+  Predicted (EN):  a man in a vest is sitting on a chair holding <unk> .
+
+
+======================================================================
+CUSTOM TRANSLATIONS
+======================================================================
+
+  DE: Ein Mann sitzt auf einem Stuhl.
+  EN: a man is sitting on a chair .
+
+  DE: Zwei Kinder spielen im Park.
+  EN: two children play in the park .
+
+  DE: Eine Frau liest ein Buch.
+  EN: a woman reading a book .
+
+  DE: Der Hund läuft über die Straße.
+  EN: the dog is running on the street .
