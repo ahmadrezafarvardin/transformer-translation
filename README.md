@@ -8,7 +8,6 @@ Every component — multi-head attention, positional encoding, masking, the Noam
 learning rate schedule — is implemented from primitives. **No use of
 `nn.Transformer`.**
 
-![training curves](results/training_curves.png)
 
 ---
 
@@ -145,7 +144,7 @@ python main.py
 Open `notebooks/demo.ipynb` in Colab — it runs the full pipeline
 (install → train → evaluate → translate) in a single session.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/transformer-translation/blob/main/notebooks/demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmadrezafarvardin/transformer-translation/blob/main/notebooks/demo.ipynb)
 
 ---
 
@@ -203,10 +202,8 @@ tgt_mask = padding_mask & causal_mask
   year={2017}
 }
 ```
-
 ---
 
 ## License
 
 MIT
-```
